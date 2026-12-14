@@ -83,7 +83,7 @@ A Machine Learning project developed during my SkillCraft Technology internship,
 
 💻 GitHub Repository: https://github.com/shariasadaf62-dotcom/House-Price-Prediction-ML
 
-🎙️ AegisVoice – AI Voice Cloning Detection & Prevention System
+3. AegisVoice – AI Voice Cloning Detection & Prevention System
 
 - Team-based hackathon project focused on detecting AI-generated voice impersonation and deepfake audio.
 - Explores voice analysis, synthetic audio detection and threat assessment.
